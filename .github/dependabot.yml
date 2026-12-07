@@ -15,6 +15,15 @@ updates:
     commit-message:
       prefix: "chore"
       include: "scope"
+    ignore:
+      - dependency-name: "*"
+        update-types:
+          - "version-update:semver-patch"
+    groups:
+      dev-dependencies:
+        dependency-type: "development"
+        update-types:
+          - "minor"
   - package-ecosystem: "github-actions"
     open-pull-requests-limit: 30
     directory: "/"
